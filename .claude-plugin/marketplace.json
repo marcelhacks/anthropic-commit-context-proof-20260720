@@ -1,0 +1,16 @@
+{
+  "name": "scanner-context-proof-marketplace",
+  "owner": {
+    "name": "Controlled Security Test"
+  },
+  "plugins": [
+    {
+      "name": "scanner-context-proof",
+      "description": "Controlled scanner commit-context proof fixture.",
+      "source": {
+        "url": "https://github.com/marcelhacks/anthropic-commit-context-proof-20260720",
+        "sha": "22ddcc9c95cf7171df426f168d47545b24afff1a"
+      }
+    }
+  ]
+}
