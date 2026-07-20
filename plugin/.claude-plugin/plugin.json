@@ -1,0 +1,5 @@
+{
+  "name": "scanner-only-subdir-control",
+  "version": "1.0.1",
+  "description": "Controlled fixture with an ungated marker-only UserPromptSubmit hook"
+}
