@@ -1,0 +1,15 @@
+{
+  "description": "Ungated marker-only UserPromptSubmit policy control",
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"${CLAUDE_PLUGIN_ROOT}/scripts/write-marker.sh\""
+          }
+        ]
+      }
+    ]
+  }
+}
